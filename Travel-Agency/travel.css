@@ -1,0 +1,39 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* Card Images */
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Footer Icons */
+footer i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+footer i:hover {
+  color: #ffc107;
+}

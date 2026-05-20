@@ -1,0 +1,31 @@
+/* style.css */
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6),
+  rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+  background-size: cover;
+  background-position: center;
+}
+
+/* Menu Images */
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Footer Icons */
+footer i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+footer i:hover {
+  color: orange;
+}
